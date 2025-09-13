@@ -1,0 +1,114 @@
+.sec3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+    padding-bottom: 22%;
+    padding-top: 10%;
+}
+.sec3-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sec3-2{
+    display: flex;
+    gap: 50px;
+}
+.box2{
+    width: 350px;
+    border: 2px solid rgb(91, 86, 77);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    gap: 15px;
+}
+.box2  > :nth-child(1){
+    font-size: 24px;
+    font-weight: 600;
+}
+.skills{
+    display: grid;
+    grid-template-columns: auto auto;
+   gap: 40px;
+}
+.skills-1 {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    font-weight: 400;
+}
+.skills-1 img{
+    width: 30px;
+}
+.skills-1-2{
+    display: flex;
+    flex-direction: column;
+}
+.skills-1-2 > :nth-child(1){
+     font-size: 18px;
+     font-weight: 600;
+}
+@media(max-width:1024px){
+    .sec3{
+        height: 90vh;
+        gap: 75px;
+    }
+.sec3-2{
+    gap: 70px;
+    flex-direction: column;
+}
+.box2{
+    width: 500px;
+    gap: 15px;
+}
+.box2  > :nth-child(1){
+    font-size: 29px;
+}
+.skills{
+   gap: 50px;
+}
+.skills-1 {
+    gap: 15px;
+   
+}
+.skills-1 img{
+    width: 35px;
+}
+.skills-1-2 > :nth-child(1){
+     font-size: 23px;
+}
+}
+@media(max-width:767px){
+    .sec3{
+        height: 90vh;
+        gap: 30px;
+    }
+.sec3-2{
+    gap: 40px;
+    flex-direction: column;
+    padding-bottom: 90px;
+}
+.box2{
+    width: 310px;
+    gap: 25px;
+}
+.box2  > :nth-child(1){
+    font-size: 20px;
+}
+.skills{
+   gap: 25px;
+}
+.skills-1 {
+    gap: 10px;
+   
+}
+.skills-1 img{
+    width: 30px;
+}
+.skills-1-2 > :nth-child(1){
+     font-size: 18px;
+}
+}
